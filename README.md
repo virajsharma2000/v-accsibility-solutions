@@ -1,0 +1,1 @@
+Hey guys, this is my repo which has various computer accsibility solutions for disabled people(which I thought on my own) and implimented them using python(my lovely programming language). These solutions basically detect the various sensations or signals which various disabled people and automate the computer using the signals.
